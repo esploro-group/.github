@@ -1,12 +1,38 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/esploro-group/.github/main/profile/assets/wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/esploro-group/.github/main/profile/assets/wordmark-light.png" alt="Esploro Group" width="400">
+  </picture>
+</p>
 
-<!--
+<p align="center"><b>We find where value is migrating.</b><br>
+Evidence-first investment research, and the open-source tools we build to do it.</p>
 
-**Here are some ideas to get you started:**
+<p align="center">
+  <a href="https://www.esploro.group">esploro.group</a> ·
+  <a href="https://www.esploro.group/method/">The method</a> ·
+  <a href="https://www.esploro.group/insights/">Insights</a> ·
+  <a href="mailto:hello@esploro.group">hello@esploro.group</a>
+</p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+Profit doesn't stay put. It moves along the value chain: from commodity to specialty, from hardware to the layer that controls the customer. **Esploro** studies where it is moving in public equities, starting with the United States and India. Every observation is traced back to the sentence in the primary filing it came from.
+
+We need tooling that is reproducible, auditable and safe to put in front of a regulator. When that tooling is useful on its own, we open-source it.
+
+### What we build
+
+| project | what it does | site |
+|---|---|---|
+| **[sigc](https://github.com/esploro-group/sigc)** | The quant's compiler: write an alpha idea in a small signal language, then backtest it and run it in production on the same runtime. Rust. | [sigc.esploro.group](https://sigc.esploro.group) |
+| **[closegate](https://github.com/esploro-group/closegate)** | The policy chokepoint for finance AI agents. Every action an agent takes passes through policy-as-code, segregation of duties, human-in-the-loop approval and a tamper-evident audit log. MCP server included. | [closegate.esploro.group](https://closegate.esploro.group) |
+| **[bondfoundry](https://github.com/esploro-group/bondfoundry)** | An AI assistant for the buy-side fixed-income desk, and a working reference implementation of the FINOS AI Governance Framework v2.0. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
+
+### How we work
+
+- **Primary sources only.** If a claim can't be traced to a filing, it doesn't go in.
+- **Method before picks.** We publish the framework and teach it before we publish any view on a named company.
+- **Built for audit.** Our tools log every decision and can replay it, because regulated finance requires that.
+
+<sub>Esploro publishes methodology and education. Nothing here is investment advice or a recommendation to buy or sell any security. See <a href="https://www.esploro.group/legal/">esploro.group/legal</a>.</sub>
