@@ -26,13 +26,13 @@ We need tooling that is reproducible, auditable and safe to put in front of a re
 | project | what it does | site |
 |---|---|---|
 | **[sigc](https://github.com/esploro-group/sigc)** | The quant's compiler: write an alpha idea in a small signal language, then backtest it and run it in production on the same runtime. Rust. | [sigc.esploro.group](https://sigc.esploro.group) |
-| **[closegate](https://github.com/esploro-group/closegate)** | The policy chokepoint for finance AI agents. Every action an agent takes passes through policy-as-code, segregation of duties, human-in-the-loop approval and a tamper-evident audit log. MCP server included. | [closegate.esploro.group](https://closegate.esploro.group) |
-| **[bondfoundry](https://github.com/esploro-group/bondfoundry)** | An AI assistant for the buy-side fixed-income desk, and a working reference implementation of the FINOS AI Governance Framework v2.0. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
+| **[closegate](https://github.com/esploro-group/closegate)** | The policy chokepoint for finance AI agents. Every write an agent attempts goes through one policy gate: segregation of duties, materiality rules, human sign-off, and an append-only audit log citing the clause that decided it. MCP server included. | [closegate.esploro.group](https://closegate.esploro.group) |
+| **[bondfoundry](https://github.com/esploro-group/bondfoundry)** | An AI assistant for the buy-side fixed-income desk: bond pricing and risk, FIX order checks, and policy-gated tools mapped to the FINOS AI Governance Framework v2.0. MCP server included. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
 
 ### How we work
 
 - **Primary sources only.** If a claim can't be traced to a filing, it doesn't go in.
 - **Method before picks.** We publish the framework and teach it before we publish any view on a named company.
-- **Built for audit.** Our tools log every decision and can replay it, because regulated finance requires that.
+- **Built for audit.** Our tools record every decision and the rule behind it, because regulated finance requires that.
 
 <sub>Esploro publishes methodology and education. Nothing here is investment advice or a recommendation to buy or sell any security. See <a href="https://www.esploro.group/legal/">esploro.group/legal</a>.</sub>
