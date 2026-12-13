@@ -27,7 +27,7 @@ We need tooling that is reproducible, auditable and safe to put in front of a re
 |---|---|---|
 | **[sigc](https://github.com/esploro-group/sigc)** | The quant's compiler: write an alpha idea in a small signal language, then backtest it and run it in production on the same runtime. Rust. | [sigc.esploro.group](https://sigc.esploro.group) |
 | **[closegate](https://github.com/esploro-group/closegate)** | The policy chokepoint for finance AI agents. Every write an agent attempts goes through one policy gate: segregation of duties, materiality rules, human sign-off, and an append-only audit log citing the clause that decided it. MCP server included. | [closegate.esploro.group](https://closegate.esploro.group) |
-| **[bondfoundry](https://github.com/esploro-group/bondfoundry)** | An AI assistant for the buy-side fixed-income desk: bond pricing and risk, FIX order checks, and policy-gated tools mapped to the FINOS AI Governance Framework v2.0. MCP server included. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
+| **bondfoundry** · *opening soon* | An AI assistant for the buy-side fixed-income desk: bond pricing and risk, FIX order checks, and policy-gated tools mapped to the FINOS AI Governance Framework v2.0. MCP server included. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
 | **autoxgb** · *opening soon* | AutoML for financial tabular data, built around XGBoost: walk-forward validation, credit and fraud templates, SHAP explanations and model cards. MCP server included. | |
 | **eventindex** · *opening soon* | Event-risk toolkit for treasury and risk teams: exposures, compliance checks on hedge orders, and hedge simulation. MCP server and Python SDK. | |
 
