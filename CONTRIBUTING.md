@@ -7,6 +7,7 @@ Esploro builds open-source tools for finance that has to be reproducible and aud
 - **Developers** (Rust, Python, Java, TypeScript): bugs, features, tests, CI and packaging.
 - **Quants and data scientists**: test strategies, validation methods and benchmarks against real workflows.
 - **Risk, compliance and legal practitioners**: check that a rule, control or mapping says what the regulation or framework actually says, and suggest test cases from real situations. File these as issues; they count as contributions and are credited the same way.
+- **Researchers** (finance, ML, formal methods, students and academics): each project has open research questions, labelled `research`. A notebook, a benchmark, a short write-up or a prototype all count as contributions, and we're happy to support work that becomes a thesis chapter or a paper. Please credit the project and share what you find.
 - **Technical writers**: install guides, tutorials and worked examples.
 - **People who build with coding agents**: issues labelled `agent-ready` are written for you.
 
@@ -26,9 +27,10 @@ Labels tell you how ready an issue is for outside help:
 |---|---|
 | `good first issue` | Small and self-contained. A good way to learn a codebase. |
 | `help wanted` | The maintainers would welcome a contribution. |
+| `research` | An open research question. A notebook, benchmark, write-up or prototype is a contribution. |
 | `agent-ready` | The issue names the files involved and has clear "Done when" criteria, so a coding agent (or a person who likes a precise brief) can pick it up. |
 
-Quick links: [all good first issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [all agent-ready issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues)
+Quick links: [open research questions](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aresearch&type=issues) · [all good first issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [all agent-ready issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues)
 
 Some issues are deliberately left without these labels. They usually need a decision from the maintainers or access to release credentials.
 

@@ -50,6 +50,7 @@ Every open issue across our projects is on one public board: **[Esploro roadmap]
 
 - **New here?** Start with a [good first issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues). Comment on it to claim it.
 - **Build with coding agents?** [`agent-ready` issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) name the files involved and say exactly when the work is done.
+- **Researcher or student?** Each project has [open research questions](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aresearch&type=issues): look-ahead bias in signal languages, policy gates for AI agents, machine-checkable regulatory evidence, leakage in financial ML. A notebook, benchmark or write-up is a contribution.
 - **Work in finance, risk or compliance?** You can contribute without writing code: tell us where a rule, control or calculation doesn't match the regulation or market practice, using the *Domain review* issue form in any repository.
 
 Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONTRIBUTING.md), and ask anything in [Discussions](https://github.com/orgs/esploro-group/discussions). Every pull request gets a review, and contributors are credited in release notes.
