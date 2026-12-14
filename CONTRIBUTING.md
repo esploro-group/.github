@@ -62,7 +62,7 @@ Pull requests written with the help of a coding agent are welcome. You are respo
 
 ## Mentorship
 
-If you'd like ongoing guidance while you contribute, see the [Open Source Mentorship Programme](https://github.com/esploro-group/.github/discussions).
+If you'd like ongoing guidance while you contribute, see the [Open Source Mentorship Programme](https://github.com/orgs/esploro-group/discussions/1).
 
 ## Security issues
 
@@ -70,7 +70,7 @@ Please do **not** report security vulnerabilities in public issues or discussion
 
 ## Questions
 
-Ask in the repository's **Q&A** discussions, or in the [organization discussions](https://github.com/esploro-group/.github/discussions) for anything that spans projects.
+Ask in the repository's **Q&A** discussions, or in the [organization discussions](https://github.com/orgs/esploro-group/discussions) for anything that spans projects.
 
 ## Code of conduct
 

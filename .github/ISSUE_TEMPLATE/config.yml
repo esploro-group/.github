@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Question or help using a project
-    url: https://github.com/esploro-group/.github/discussions
+    url: https://github.com/orgs/esploro-group/discussions
     about: Ask in Discussions (Q&A). You'll usually get a faster answer there.
   - name: Want to contribute? Start here
     url: https://github.com/orgs/esploro-group/projects/1
