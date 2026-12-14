@@ -30,7 +30,7 @@ Labels tell you how ready an issue is for outside help:
 | `research` | An open research question. A notebook, benchmark, write-up or prototype is a contribution. |
 | `agent-ready` | The issue names the files involved and has clear "Done when" criteria, so a coding agent (or a person who likes a precise brief) can pick it up. |
 
-Quick links: [open research questions](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aresearch&type=issues) · [all good first issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [all agent-ready issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues)
+Quick links: [open research questions](https://github.com/orgs/esploro-group/discussions/4) · [all good first issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [all agent-ready issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues)
 
 Some issues are deliberately left without these labels. They usually need a decision from the maintainers or access to release credentials.
 
