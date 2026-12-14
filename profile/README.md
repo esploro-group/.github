@@ -43,6 +43,7 @@ We need tooling that is reproducible, auditable and safe to put in front of a re
 | **[closegate](https://github.com/esploro-group/closegate)** | The policy chokepoint for finance AI agents. Every write an agent attempts goes through one policy gate: segregation of duties, materiality rules, human sign-off, and an append-only audit log citing the clause that decided it. MCP server included. | [closegate.esploro.group](https://closegate.esploro.group) |
 | **[bondfoundry](https://github.com/esploro-group/bondfoundry)** | An AI assistant for the buy-side fixed-income desk: bond pricing and risk, FIX order checks, and policy-gated tools mapped to the FINOS AI Governance Framework v2.0. MCP server included. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
 | **[regulus](https://github.com/esploro-group/regulus)** | The EU and UK compliance plane for Google ADK: audit trail, retention, kill switch, model-risk tiering and framework-mapped evidence for agents under the FCA, PRA, DORA and the EU AI Act. Java. | |
+| **[autoxgb](https://github.com/esploro-group/autoxgb)** | AutoML for financial tabular data on XGBoost: walk-forward validation and an out-of-time holdout by default, SHAP explanations and a model card with every model. CLI, Python and scikit-learn API, MCP server and a local web UI. Python. | |
 
 ### Contribute
 
@@ -50,7 +51,7 @@ Every open issue across our projects is on one public board: **[Esploro roadmap]
 
 - **New here?** Start with a [good first issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues). Comment on it to claim it.
 - **Build with coding agents?** [`agent-ready` issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) name the files involved and say exactly when the work is done.
-- **Researcher or student?** We keep a list of [open research questions](https://github.com/orgs/esploro-group/discussions/4) across the projects: look-ahead bias in signal languages, segregation of duties for AI agents, prompt injection through trade data, tamper-evident audit logs that still allow GDPR erasure. A notebook, benchmark or write-up is a contribution.
+- **Researcher or student?** We keep a list of [open research questions](https://github.com/orgs/esploro-group/discussions/4) across the projects: look-ahead bias in signal languages, segregation of duties for AI agents, prompt injection through trade data, detecting look-ahead leakage in tabular features, tamper-evident audit logs that still allow GDPR erasure. A notebook, benchmark or write-up is a contribution.
 - **Work in finance, risk or compliance?** You can contribute without writing code: tell us where a rule, control or calculation doesn't match the regulation or market practice, using the *Domain review* issue form in any repository.
 
 Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONTRIBUTING.md), and ask anything in [Discussions](https://github.com/orgs/esploro-group/discussions). Every pull request gets a review, and contributors are credited in release notes.
