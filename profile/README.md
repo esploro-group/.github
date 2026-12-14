@@ -44,4 +44,14 @@ We need tooling that is reproducible, auditable and safe to put in front of a re
 | **[bondfoundry](https://github.com/esploro-group/bondfoundry)** | An AI assistant for the buy-side fixed-income desk: bond pricing and risk, FIX order checks, and policy-gated tools mapped to the FINOS AI Governance Framework v2.0. MCP server included. | [bondfoundry.esploro.group](https://bondfoundry.esploro.group) |
 | **[regulus](https://github.com/esploro-group/regulus)** | The EU and UK compliance plane for Google ADK: audit trail, retention, kill switch, model-risk tiering and framework-mapped evidence for agents under the FCA, PRA, DORA and the EU AI Act. Java. | |
 
+### Contribute
+
+Every open issue across our projects is on one public board: **[Esploro roadmap](https://github.com/orgs/esploro-group/projects/1)**, with a priority and a size for each.
+
+- **New here?** Start with a [good first issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues). Comment on it to claim it.
+- **Build with coding agents?** [`agent-ready` issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) name the files involved and say exactly when the work is done.
+- **Work in finance, risk or compliance?** You can contribute without writing code: tell us where a rule, control or calculation doesn't match the regulation or market practice, using the *Domain review* issue form in any repository.
+
+Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONTRIBUTING.md), and ask anything in [Discussions](https://github.com/esploro-group/.github/discussions). Every pull request gets a review, and contributors are credited in release notes.
+
 <sub>Esploro publishes methodology and education. Nothing here is investment advice or a recommendation to buy or sell any security. See <a href="https://www.esploro.group/legal/">esploro.group/legal</a>.</sub>

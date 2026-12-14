@@ -1,0 +1,35 @@
+name: Domain review (finance, risk, compliance)
+description: A rule, control, mapping or calculation doesn't match the regulation, framework or market practice
+labels: [domain-review]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You don't need to write code to contribute here. If a rule, control, regulatory mapping or calculation is wrong, incomplete or missing an exception, tell us. Please don't include confidential information or views on specific securities.
+  - type: input
+    id: where
+    attributes:
+      label: Where in the project
+      placeholder: file path, rule id, tool name or docs page
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: The regulation, framework, standard or convention, with article/section/paragraph.
+      placeholder: e.g. COBS 4.12A.13R, MiCA Art 4(2), 17 CFR 240.15l-1(a)(2)(ii), ISDA convention
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What's wrong or missing
+      description: What the project does today, and what the source actually requires (quote the relevant text if you can).
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: A test case
+      description: A concrete situation (inputs and the expected outcome) that shows the difference.

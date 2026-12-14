@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or help using a project
+    url: https://github.com/esploro-group/.github/discussions
+    about: Ask in Discussions (Q&A). You'll usually get a faster answer there.
+  - name: Want to contribute? Start here
+    url: https://github.com/orgs/esploro-group/projects/1
+    about: The public roadmap board. Pick a "good first issue" or "agent-ready" item and comment to claim it.
+  - name: Report a security vulnerability
+    url: https://github.com/esploro-group/.github/blob/main/SECURITY.md
+    about: Please report privately, not in a public issue.
