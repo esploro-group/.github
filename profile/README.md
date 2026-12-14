@@ -60,15 +60,9 @@ Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONT
 <!-- contributors:start -->
 ### Contributors
 
-People outside the core team who have landed changes in our open-source projects. Thank you.
+Thank you to everyone who has contributed to our open-source projects.
 
 <a href="https://github.com/ayushdwivedi-stack" title="ayushdwivedi-stack"><img src="https://github.com/ayushdwivedi-stack.png?size=96" width="48" height="48" alt="ayushdwivedi-stack"></a> <a href="https://github.com/Anasshaikh111" title="Anasshaikh111"><img src="https://github.com/Anasshaikh111.png?size=96" width="48" height="48" alt="Anasshaikh111"></a> <a href="https://github.com/techkayacodes" title="techkayacodes"><img src="https://github.com/techkayacodes.png?size=96" width="48" height="48" alt="techkayacodes"></a> <a href="https://github.com/exitliqllm" title="exitliqllm"><img src="https://github.com/exitliqllm.png?size=96" width="48" height="48" alt="exitliqllm"></a> <a href="https://github.com/alvarotechdev" title="alvarotechdev"><img src="https://github.com/alvarotechdev.png?size=96" width="48" height="48" alt="alvarotechdev"></a>
-
-- [@ayushdwivedi-stack](https://github.com/ayushdwivedi-stack): [closegate#29](https://github.com/esploro-group/closegate/pull/29)
-- [@Anasshaikh111](https://github.com/Anasshaikh111): [closegate#38](https://github.com/esploro-group/closegate/pull/38)
-- [@techkayacodes](https://github.com/techkayacodes): [bondfoundry#25](https://github.com/esploro-group/bondfoundry/pull/25)
-- [@exitliqllm](https://github.com/exitliqllm): [bondfoundry#37](https://github.com/esploro-group/bondfoundry/pull/37)
-- [@alvarotechdev](https://github.com/alvarotechdev): [regulus#39](https://github.com/esploro-group/regulus/pull/39)
 
 Your name can be here next: start with the [call for contributors](https://github.com/orgs/esploro-group/discussions/3).
 <!-- contributors:end -->
