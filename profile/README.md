@@ -81,6 +81,20 @@ We need tooling that is reproducible, auditable and safe to put in front of a re
 | **[autoxgb](https://github.com/esploro-group/autoxgb)** | AutoML for financial tabular data on XGBoost: walk-forward validation and an out-of-time holdout by default, SHAP explanations and a model card with every model. CLI, Python and scikit-learn API, MCP server and a local web UI. Python. | |
 | **[eventindex](https://github.com/esploro-group/eventindex)** | Event-risk toolkit for treasury and risk teams: model exposures to dated regulatory and macro events, check a hedge against a compliance policy, and simulate its effect on budget-at-risk, with a signed audit trail. REST API, MCP server and Python SDK. Rust. | |
 
+### Esploro Group Press
+
+We publish open books, written in the open and checked by the people who do the work.
+
+**[Governed by Design](https://github.com/esploro-group/governed-by-design)** is a series on building compliant AI agents in financial services.
+- **UK volume (draft):** three books with law and guidance as at December 2026.
+  - *Governance & Risk* for boards, risk and compliance.
+  - *Architecture & Strategy* for CTOs and architects.
+  - *Implementation & Operations* for engineers. It has runnable companion code.
+- **Verification:** every chapter has a verification ledger listing its primary sources and the claims a practitioner should check.
+- **Proposed volumes:** EU, Singapore, India, US, Hong Kong, Australia and the UAE, plus sector volumes on insurance, payments and capital markets.
+
+Text is CC BY-NC-SA 4.0 and code is Apache-2.0. Verifiers and contributors are named in the book's acknowledgements, or credited anonymously by role if they prefer.
+
 ### Contribute
 
 Every open issue across our projects is on one public board: **[Esploro roadmap](https://github.com/orgs/esploro-group/projects/1)**, with a priority and a size for each.
@@ -88,7 +102,7 @@ Every open issue across our projects is on one public board: **[Esploro roadmap]
 - **New here?** Start with a [good first issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues). Comment on it to claim it.
 - **Build with coding agents?** [`agent-ready` issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) name the files involved and say exactly when the work is done.
 - **Researcher or student?** We keep a list of [open research questions](https://github.com/orgs/esploro-group/discussions/4) across the projects: look-ahead bias in signal languages, segregation of duties for AI agents, prompt injection through trade data, detecting look-ahead leakage in tabular features, basis risk between an event contract and a real exposure, tamper-evident audit logs that still allow GDPR erasure. A notebook, benchmark or write-up is a contribution.
-- **Work in finance, risk or compliance?** You can contribute without writing code: tell us where a rule, control or calculation doesn't match the regulation or market practice, using the *Domain review* issue form in any repository.
+- **Work in finance, risk or compliance?** You can contribute without writing code: tell us where a rule, control or calculation doesn't match the regulation or market practice, using the *Domain review* issue form in any repository. Or [verify a chapter](https://github.com/esploro-group/governed-by-design/issues?q=is%3Aopen+label%3Apractitioner-wanted) of *Governed by Design* in your jurisdiction, and be credited in the book.
 
 Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONTRIBUTING.md) and [how to stand out as a contributor](https://github.com/esploro-group/.github/blob/main/STANDING-OUT.md), and ask anything in [Discussions](https://github.com/orgs/esploro-group/discussions). Every pull request gets a review, and contributors are credited in release notes.
 
