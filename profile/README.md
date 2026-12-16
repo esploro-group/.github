@@ -93,6 +93,8 @@ We publish open books, written in the open and checked by the people who do the 
 - **Verification:** every chapter has a verification ledger listing its primary sources and the claims a practitioner should check.
 - **Proposed volumes:** EU, Singapore, India, US, Hong Kong, Australia and the UAE, plus sector volumes on insurance, payments and capital markets.
 
+**[Read it online](https://esploro-group.github.io/governed-by-design/)** · **[Download the draft PDFs](https://github.com/esploro-group/governed-by-design/releases/tag/uk-draft-2026-12)** · **[Verify a chapter](https://github.com/esploro-group/governed-by-design/issues?q=is%3Aopen+label%3Apractitioner-wanted)**
+
 Text is CC BY-NC-SA 4.0 and code is Apache-2.0. Verifiers and contributors are named in the book's acknowledgements, or credited anonymously by role if they prefer.
 
 ### Contribute
