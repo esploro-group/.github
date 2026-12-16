@@ -50,6 +50,15 @@ Projects: [sigc](https://github.com/esploro-group/sigc) for signals and backtest
 
 Projects: [closegate](https://github.com/esploro-group/closegate) for the financial close, [bondfoundry](https://github.com/esploro-group/bondfoundry) for the fixed-income desk, [regulus](https://github.com/esploro-group/regulus) for agents under EU and UK rules, and [eventindex](https://github.com/esploro-group/eventindex) for policy-checked hedges.
 
+**Where the standards are set.** A few regulators decide what "good" looks like for AI in finance, and the rest of the world tends to follow them. We build to their expectations first:
+
+- **United Kingdom.** The FCA pioneered the regulatory sandbox, and it now runs live testing for AI in financial services. Its Consumer Duty judges firms by the outcomes customers actually get, whether a person or a model served them. The PRA's model risk principles set the bar for banks' models, AI included. [regulus](https://github.com/esploro-group/regulus) maps its controls to FCA and PRA expectations.
+- **Singapore.** MAS set out the FEAT principles (fairness, ethics, accountability and transparency) for AI in finance. Through Veritas and Project MindForge it worked with the industry on tooling to assess AI and on a risk framework for generative AI, and it has since proposed supervisory guidelines on AI risk management. It is one of the clearest examples of a regulator and an industry building the tooling together. We don't encode MAS rules yet. If you know them, that's one of the most useful things you could bring here.
+- **European Union.** The AI Act and DORA turn AI and operational resilience into enforceable obligations, with credit scoring treated as a high-risk use.
+- **United States.** SEC and FINRA rules on communications, best interest and market access apply to automated systems as they do to people.
+
+Our controls are written so that the evidence one regulator asks for can be produced for another. One audit trail, mapped to several frameworks, beats a separate project per jurisdiction.
+
 If you work on either problem, as a quant, an ML engineer, a compliance or risk practitioner, or a researcher, we'd like to hear from you in [Discussions](https://github.com/orgs/esploro-group/discussions).
 
 ### How we work
