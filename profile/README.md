@@ -32,7 +32,7 @@ Profit doesn't stay put: it moves along the value chain. **Esploro** studies whe
 | **[regulus](https://github.com/esploro-group/regulus)** | EU and UK compliance plane for Google ADK agents. Java. |
 | **[eventindex](https://github.com/esploro-group/eventindex)** | Event-risk exposures and policy-checked hedges for treasury teams. Rust. |
 
-**Use them from Claude Code or Codex:** `claude plugin marketplace add esploro-group/.github`, then install `sigc`, `autoxgb`, `closegate`, `bondfoundry` or `eventindex` with `@esploro-group` (e.g. `claude plugin install sigc@esploro-group`). Codex reads the same marketplace.
+**Use them from Claude Code or Codex:** `claude plugin marketplace add esploro-group/.github`, then install `sigc`, `autoxgb`, `closegate`, `bondfoundry` or `eventindex` with `@esploro-group` (e.g. `claude plugin install sigc@esploro-group`). In Codex, add each project's own repository instead (e.g. `codex plugin marketplace add esploro-group/sigc`, then `codex plugin add sigc@sigc`).
 
 ### Esploro Group Press
 
