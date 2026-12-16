@@ -55,7 +55,7 @@ Every open issue across our projects is on one public board: **[Esploro roadmap]
 - **Researcher or student?** We keep a list of [open research questions](https://github.com/orgs/esploro-group/discussions/4) across the projects: look-ahead bias in signal languages, segregation of duties for AI agents, prompt injection through trade data, detecting look-ahead leakage in tabular features, basis risk between an event contract and a real exposure, tamper-evident audit logs that still allow GDPR erasure. A notebook, benchmark or write-up is a contribution.
 - **Work in finance, risk or compliance?** You can contribute without writing code: tell us where a rule, control or calculation doesn't match the regulation or market practice, using the *Domain review* issue form in any repository.
 
-Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONTRIBUTING.md), and ask anything in [Discussions](https://github.com/orgs/esploro-group/discussions). Every pull request gets a review, and contributors are credited in release notes.
+Read [how to contribute](https://github.com/esploro-group/.github/blob/main/CONTRIBUTING.md) and [how to stand out as a contributor](https://github.com/esploro-group/.github/blob/main/STANDING-OUT.md), and ask anything in [Discussions](https://github.com/orgs/esploro-group/discussions). Every pull request gets a review, and contributors are credited in release notes.
 
 <sub>Esploro publishes methodology and education. Nothing here is investment advice or a recommendation to buy or sell any security. See <a href="https://www.esploro.group/legal/">esploro.group/legal</a>.</sub>
 <!-- contributors:start -->

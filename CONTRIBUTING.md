@@ -11,6 +11,8 @@ Esploro builds open-source tools for finance that has to be reproducible and aud
 - **Technical writers**: install guides, tutorials and worked examples.
 - **People who build with coding agents**: issues labelled `agent-ready` are written for you.
 
+Want your contributions to count for your career? Read [Standing out as an Esploro contributor](STANDING-OUT.md): contributor teams, CVs, blog posts and profile READMEs.
+
 ## Pick an issue
 
 All open work is on the public roadmap board: **https://github.com/orgs/esploro-group/projects/1**
