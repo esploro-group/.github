@@ -32,6 +32,8 @@ Profit doesn't stay put: it moves along the value chain. **Esploro** studies whe
 | **[regulus](https://github.com/esploro-group/regulus)** | EU and UK compliance plane for Google ADK agents. Java. |
 | **[eventindex](https://github.com/esploro-group/eventindex)** | Event-risk exposures and policy-checked hedges for treasury teams. Rust. |
 
+**Use them from Claude Code or Codex:** `claude plugin marketplace add esploro-group/.github`, then install `sigc`, `autoxgb`, `closegate`, `bondfoundry` or `eventindex` with `@esploro-group` (e.g. `claude plugin install sigc@esploro-group`). Codex reads the same marketplace.
+
 ### Esploro Group Press
 
 **[Governed by Design](https://github.com/esploro-group/governed-by-design)**: open books on building compliant AI agents in financial services, verified by practitioners. [Read online](https://esploro-group.github.io/governed-by-design/) · [PDFs](https://github.com/esploro-group/governed-by-design/releases/tag/uk-draft-2026-12) · [verify a chapter](https://github.com/esploro-group/governed-by-design/issues?q=is%3Aopen+label%3Apractitioner-wanted)

@@ -1,0 +1,85 @@
+{
+  "name": "esploro-group",
+  "description": "Esploro Group's open-source finance tools for coding agents: each plugin wires the project's MCP server and adds skills for its workflows.",
+  "owner": {
+    "name": "Esploro Group",
+    "url": "https://github.com/esploro-group"
+  },
+  "plugins": [
+    {
+      "name": "sigc",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/sigc"
+      },
+      "description": "Write, check and backtest .sig trading signals through the sigc MCP server, inside research sessions with a trial ledger, a deflated Sharpe ratio and a sealed holdout.",
+      "homepage": "https://github.com/esploro-group/sigc",
+      "category": "data-science",
+      "tags": [
+        "quant",
+        "backtesting",
+        "mcp"
+      ]
+    },
+    {
+      "name": "autoxgb",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/autoxgb"
+      },
+      "description": "Train governed XGBoost models with walk-forward validation and leakage checks, review them, and write model cards, through the AutoXGBoost MCP servers.",
+      "homepage": "https://github.com/esploro-group/autoxgb",
+      "category": "data-science",
+      "tags": [
+        "machine-learning",
+        "credit-risk",
+        "mcp"
+      ]
+    },
+    {
+      "name": "bondfoundry",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/bondfoundry"
+      },
+      "description": "Bond pricing and risk, credit review and policy-gate dry runs through the BondFoundry desk MCP server, with skills that keep every number tied to a tool result.",
+      "homepage": "https://github.com/esploro-group/bondfoundry",
+      "category": "finance",
+      "tags": [
+        "fixed-income",
+        "risk",
+        "mcp"
+      ]
+    },
+    {
+      "name": "eventindex",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/eventindex"
+      },
+      "description": "Event-risk exposure, pre-trade compliance checks and hedge simulation for treasury and risk teams, through the read-only eventindex-mcp server.",
+      "homepage": "https://github.com/esploro-group/eventindex",
+      "category": "finance",
+      "tags": [
+        "treasury",
+        "risk",
+        "mcp"
+      ]
+    },
+    {
+      "name": "closegate",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/closegate"
+      },
+      "description": "Work under closegate's policy gate through its MCP server, with skills for proposing journals and payments, handling approvals and reading the audit trail, and an opt-in fail-closed hook that gates other MCP tools.",
+      "homepage": "https://github.com/esploro-group/closegate",
+      "category": "productivity",
+      "tags": [
+        "finance",
+        "policy-gate",
+        "mcp"
+      ]
+    }
+  ]
+}
