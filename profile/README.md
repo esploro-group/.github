@@ -21,6 +21,10 @@ Profit doesn't stay put: it moves along the value chain. **Esploro** studies whe
 
 **Read more:** [what we research](https://github.com/esploro-group/.github/blob/main/notes/research.md) · [where AI meets finance](https://github.com/esploro-group/.github/blob/main/notes/ai-in-finance.md) · [where the standards are set](https://github.com/esploro-group/.github/blob/main/notes/regulators.md)
 
+### Lean for finance
+
+Finance runs on rules that must hold every time: no self-approval, no trading on tomorrow's prices, no "compliant" answer resting on a fact nobody knows. We state those rules in [Lean](https://lean-lang.org/), whose kernel checks every proof, so a rule holds for every input rather than only the cases someone tested. Coding agents can draft the proofs; the kernel decides whether they're right. It works today in lexcore and carveout, and first Lean issues are open in sigc, closegate, bondfoundry, autoxgb, eventindex and regulog. **[Read the plain-language overview](https://github.com/esploro-group/.github/blob/main/notes/lean-for-finance.md)** · [open `lean-for-finance` issues](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Alean-for-finance&type=issues)
+
 ### Open source
 
 | project | what it does |
