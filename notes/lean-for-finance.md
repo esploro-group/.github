@@ -52,6 +52,7 @@ Writing a rule down precisely tends to find problems before any proof is attempt
 
 - **Start here:** [Lean for finance people in 15 minutes (lexcore#89)](https://github.com/esploro-group/lexcore/issues/89) and [read a Lean certificate line by line (carveout#60)](https://github.com/esploro-group/carveout/issues/60). Both are good first issues.
 - **Write Lean, or want to learn with Claude Code or Codex?** Every issue labelled [`lean-for-finance`](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Alean-for-finance&type=issues) says what to prove, in plain words, and how to check it with `lake build`.
+- **Talk about it:** the [Lean for finance announcement](https://github.com/orgs/esploro-group/discussions/13) is the place for questions and ideas.
 - **Know the law, the controls or the market?** No Lean needed: check a reading against the text ([lexcore#13](https://github.com/esploro-group/lexcore/issues/13)), or tell us where a rule doesn't match practice with the *Domain review* form in any repository.
 
 Comment on an issue to claim it. Questions go to [Discussions](https://github.com/orgs/esploro-group/discussions). Nothing here is legal or investment advice.
