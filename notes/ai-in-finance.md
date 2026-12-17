@@ -21,6 +21,6 @@ Projects: [sigc](https://github.com/esploro-group/sigc) for signals and backtest
 - rules that fail closed when a fact is missing;
 - a record of every decision that cites the clause behind it, mapped to the frameworks a supervisor will ask about.
 
-Projects: [closegate](https://github.com/esploro-group/closegate) for the financial close, [bondfoundry](https://github.com/esploro-group/bondfoundry) for the fixed-income desk, [regulus](https://github.com/esploro-group/regulus) for agents under EU and UK rules, and [eventindex](https://github.com/esploro-group/eventindex) for policy-checked hedges.
+Projects: [closegate](https://github.com/esploro-group/closegate) for the financial close, [bondfoundry](https://github.com/esploro-group/bondfoundry) for the fixed-income desk, [regulus](https://github.com/esploro-group/regulus) for agents under EU and UK rules, [eventindex](https://github.com/esploro-group/eventindex) for policy-checked hedges, [regulog](https://github.com/esploro-group/regulog) for compliance checks inside agent frameworks, [carveout](https://github.com/esploro-group/carveout) for fail-closed rule packs whose decisions the Lean kernel checks, and [lexcore](https://github.com/esploro-group/lexcore) for the regulation itself, pinned to its source text and formalised in Lean 4.
 
 The regulators whose expectations we build to are covered in [where the standards are set](regulators.md).

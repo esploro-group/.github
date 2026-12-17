@@ -80,6 +80,51 @@
         "policy-gate",
         "mcp"
       ]
+    },
+    {
+      "name": "lexcore",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/lexcore"
+      },
+      "description": "Quote financial regulation word for word with its hash, check when it last matched the official source, and read lexcore's recorded interpretations, through the read-only lexcore MCP server.",
+      "homepage": "https://github.com/esploro-group/lexcore",
+      "category": "finance",
+      "tags": [
+        "regulation",
+        "lean",
+        "mcp"
+      ]
+    },
+    {
+      "name": "carveout",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/carveout"
+      },
+      "description": "Ask whether an action is allowed under a rule pack and get compliant, violation, escalate or not applicable, citing the exact clause, through carveout's read-only MCP server. Rules are unreviewed drafts.",
+      "homepage": "https://github.com/esploro-group/carveout",
+      "category": "finance",
+      "tags": [
+        "compliance",
+        "rules-as-code",
+        "mcp"
+      ]
+    },
+    {
+      "name": "regulog",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/regulog"
+      },
+      "description": "Check an agent's proposed action against rule packs before it runs, get released, blocked, escalated or refused with the rule behind it, and replay proof records, through the regulog MCP server.",
+      "homepage": "https://github.com/esploro-group/regulog",
+      "category": "finance",
+      "tags": [
+        "compliance",
+        "agents",
+        "mcp"
+      ]
     }
   ]
 }
