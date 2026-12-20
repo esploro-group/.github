@@ -50,6 +50,10 @@ The tools are built to work together and inside the agent frameworks people alre
 
 Finished one issue? Try an integration issue in a different project; it's the quickest way to learn how the pieces fit.
 
+### Esploro talent
+
+A hub of talent for the new era of financial work. **[esploro-group/talent](https://github.com/esploro-group/talent)** lists people who have shipped work in these projects, with what they can do, whether they're available, and their merged pull requests as proof of work. Hiring? Browse it or [post a role](https://github.com/esploro-group/talent/issues/new?template=role.yml). Contributed? [Add yourself](https://github.com/esploro-group/talent/blob/main/JOINING.md).
+
 ### Esploro Group Press
 
 **[Governed by Design](https://github.com/esploro-group/governed-by-design)**: open books on building compliant AI agents in financial services, verified by practitioners. [Read online](https://esploro-group.github.io/governed-by-design/) · [PDFs](https://github.com/esploro-group/governed-by-design/releases/tag/uk-draft-2026-12) · [verify a chapter](https://github.com/esploro-group/governed-by-design/issues?q=is%3Aopen+label%3Apractitioner-wanted)
