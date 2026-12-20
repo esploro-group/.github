@@ -39,6 +39,8 @@ Finance runs on rules that must hold every time: no self-approval, no trading on
 | **[carveout](https://github.com/esploro-group/carveout)** | Ask "am I allowed to do this?" and get allow, block or escalate, citing the exact clause. Fails closed. Python. |
 | **[regulog](https://github.com/esploro-group/regulog)** | Compliance checks between an AI agent and its actions, with a replayable record of why. Python. |
 
+**Curated lists:** [regulation as code](https://github.com/esploro-group/awesome-regulation-as-code) · [AI governance in finance](https://github.com/esploro-group/awesome-ai-governance-finance) · [formal methods for finance](https://github.com/esploro-group/awesome-formal-methods-finance). Each has [`new entry`](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3A%22new+entry%22&type=issues) issues to start with.
+
 **Use them from Claude Code or Codex:** `claude plugin marketplace add esploro-group/.github`, then install `sigc`, `autoxgb`, `closegate`, `bondfoundry`, `eventindex`, `lexcore`, `carveout` or `regulog` with `@esploro-group` (e.g. `claude plugin install sigc@esploro-group`). In Codex, add each project's own repository instead (e.g. `codex plugin marketplace add esploro-group/sigc`, then `codex plugin add sigc@sigc`).
 
 ### Connect the projects
