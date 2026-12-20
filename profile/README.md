@@ -41,6 +41,15 @@ Finance runs on rules that must hold every time: no self-approval, no trading on
 
 **Use them from Claude Code or Codex:** `claude plugin marketplace add esploro-group/.github`, then install `sigc`, `autoxgb`, `closegate`, `bondfoundry`, `eventindex`, `lexcore`, `carveout` or `regulog` with `@esploro-group` (e.g. `claude plugin install sigc@esploro-group`). In Codex, add each project's own repository instead (e.g. `codex plugin marketplace add esploro-group/sigc`, then `codex plugin add sigc@sigc`).
 
+### Connect the projects
+
+The tools are built to work together and inside the agent frameworks people already use. Each [`integration` issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues) wires one project into another, or into an outside framework, and lands as an adapter in the project that uses it:
+
+- **Between our projects:** closegate, bondfoundry, regulog and eventindex audit logs feed regulus evidence; autoxgb model cards feed regulus model-risk tiers; eventindex hedges and sigc holdouts go through closegate sign-off; regulus, bondfoundry and the books pin their legal citations to lexcore.
+- **Into agent frameworks:** regulog adapters for Google ADK, Microsoft Agent Framework, LangChain middleware, CrewAI hooks and Pydantic AI.
+
+Finished one issue? Try an integration issue in a different project; it's the quickest way to learn how the pieces fit.
+
 ### Esploro Group Press
 
 **[Governed by Design](https://github.com/esploro-group/governed-by-design)**: open books on building compliant AI agents in financial services, verified by practitioners. [Read online](https://esploro-group.github.io/governed-by-design/) · [PDFs](https://github.com/esploro-group/governed-by-design/releases/tag/uk-draft-2026-12) · [verify a chapter](https://github.com/esploro-group/governed-by-design/issues?q=is%3Aopen+label%3Apractitioner-wanted)
