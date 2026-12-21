@@ -48,7 +48,7 @@ Finance runs on rules that must hold every time: no self-approval, no trading on
 
 The tools are built to work together and inside the agent frameworks people already use. Each [`integration` issue](https://github.com/search?q=org%3Aesploro-group+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues) wires one project into another, or into an outside framework, and lands as an adapter in the project that uses it:
 
-- **Between our projects:** closegate, bondfoundry, regulog and eventindex audit logs feed regulus evidence; autoxgb model cards feed regulus model-risk tiers; eventindex hedges and sigc holdouts go through closegate sign-off; regulus, bondfoundry and the books pin their legal citations to lexcore. Next up: regllm reads lexcore's pinned corpus as a training-data source ([regllm#31](https://github.com/esploro-group/regllm/issues/31)) and turns carveout scenarios into eval cases ([regllm#32](https://github.com/esploro-group/regllm/issues/32)).
+- **Between our projects:** closegate, bondfoundry, regulog and eventindex audit logs feed regulus evidence; autoxgb model cards feed regulus model-risk tiers; eventindex hedges and sigc holdouts go through closegate sign-off; regulus, bondfoundry and the books pin their legal citations to lexcore. regllm reads lexcore's pinned corpus as a training-data source ([regllm#31](https://github.com/esploro-group/regllm/issues/31)); next up, it turns carveout scenarios into eval cases ([regllm#32](https://github.com/esploro-group/regllm/issues/32)).
 - **Into agent frameworks:** regulog adapters for Google ADK, Microsoft Agent Framework, LangChain middleware, CrewAI hooks and Pydantic AI.
 
 Finished one issue? Try an integration issue in a different project; it's the quickest way to learn how the pieces fit.
