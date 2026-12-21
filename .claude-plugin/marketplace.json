@@ -125,6 +125,21 @@
         "agents",
         "mcp"
       ]
+    },
+    {
+      "name": "shadowdesk",
+      "source": {
+        "source": "github",
+        "repo": "esploro-group/shadowdesk"
+      },
+      "description": "Trading-desk software for your own account: your agent proposes, a fixed risk gate decides. Sim, shadow and paper.",
+      "homepage": "https://github.com/esploro-group/shadowdesk",
+      "category": "finance",
+      "tags": [
+        "trading",
+        "risk",
+        "mcp"
+      ]
     }
   ]
 }
