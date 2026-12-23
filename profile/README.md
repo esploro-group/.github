@@ -236,7 +236,7 @@ Thank you to everyone who has contributed to our open-source projects. Ordered b
 <a href="https://github.com/sultanofficial717" title="sultanofficial717"><img src="https://github.com/sultanofficial717.png?size=96" width="48" height="48" alt="sultanofficial717"></a>
 <a href="https://github.com/PiyushNile1509" title="PiyushNile1509"><img src="https://github.com/PiyushNile1509.png?size=96" width="48" height="48" alt="PiyushNile1509"></a>
 <a href="https://github.com/volkan-creator" title="volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator"></a>
-<a href="https://github.com/MhDTam" title="MhDTam"><img src="https://github.com/MhDTam.png?size=96" width="48" height="48" alt="MhDTam"></a>
+<a href="https://github.com/MhDTam" title="MhDTam"><img src="https://github.com/MhDTam.png?size=96" width="48" height="48" alt="MhDTam"></a><a href="https://github.com/atirupati7" title="atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7"></a>
 
 Your name can be here next: start with the [call for contributors](https://github.com/orgs/esploro-group/discussions/3).
 <!-- contributors:end -->
